@@ -3,7 +3,7 @@ your template files.
 
 Each file and directory in the template are copied to the target.
 
-The file/directory name can include [JMTE][https://github.com/DJCordhose/jmte] markup. 
+The file/directory name can include [JMTE](https://github.com/DJCordhose/jmte) markup. 
 
 As an example you could have a file (or folder) named: `some-${user.name}.txt` which would include the value of the `user.name` property in the resulting file.
 
