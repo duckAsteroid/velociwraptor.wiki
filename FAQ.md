@@ -1,0 +1,2 @@
+# I get strange characters like `[34m` in my (Windows) console, what's that about?
+Velociwraptor tries to use the Ansi library to decorate (colour) the console output. This does not work properly (yet) on Windows. You can disable the colouring with the `-x` command line switch. Or use a more interactive console like Cygwin.
