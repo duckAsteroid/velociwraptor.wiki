@@ -33,3 +33,9 @@ If the input data contains `Greeting="World"` then the output would be:
 Hello World - this is an ordinary template section.
 ${Greeting} has no special meaning here, but this string is copied to the output.
 ```
+# Template Variable Values
+A template is normally supplied with a set of default values for variables in a `default.json` file.
+
+These values can be overridden at run time by supplying (one or more) JSON files via the command line `-j` parameter. These files are searched in order, last value defined is used. 
+
+When run in interactive mode, each value found via the above JSON file(s) is then prompted to the user console (accept the default or supply your own value).
